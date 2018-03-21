@@ -1,4 +1,4 @@
-Hiya! Welcome to Anna's fancy list of things she used/uses to learn All The Security Things™. 
+Hiya! Welcome to [Anna](https://twitter.com/securitanna)'s fancy list of things she used/uses to learn All The Security Things™. 
 
 **[Not sure where to start?](https://github.com/annalorimer/security-resources/wiki/Getting-Started!)**
 
