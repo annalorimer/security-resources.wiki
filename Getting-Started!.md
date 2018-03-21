@@ -22,4 +22,3 @@ Not gonna lie, I asked "How do I get started in security?" (and variations there
 <br>
 
 7. Get yourself a bookmarking tool such as [Pocket](https://getpocket.com/). There will be lots of things you'll want to save for later and you'll need a way to organize them. (Don't be like me and use Twitter likes as your bookmarking tool)
-  * This is actually a good opportunity to check out [Security Planner](https://securityplanner.org/#/) to learn more about how to manage your online privacy!
