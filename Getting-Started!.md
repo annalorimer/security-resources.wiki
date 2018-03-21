@@ -17,7 +17,7 @@ Not gonna lie, I asked "How do I get started in security?" (and variations there
 
 <br>
 
-6. Don't just read about it! Reading about security is all well and good, but coding exploits will solidify your understanding. Check out the [CTFs](#ctfs) section to get started.
+6. Don't just read about it! Reading about security is all well and good, but coding exploits will solidify your understanding. Check out the [CTFs](https://github.com/annalorimer/security-resources/wiki/CTFs) section to get started.
 
 <br>
 
