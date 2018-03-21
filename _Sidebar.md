@@ -2,6 +2,8 @@
 <br>
 [Getting Started!](https://github.com/annalorimer/security-resources/wiki/Getting-Started!)
 <br>
+[FAQ](https://github.com/annalorimer/security-resources/wiki/FAQ)
+<br>
 [Android](https://github.com/annalorimer/security-resources/wiki/Android)
 <br>
 [ARM](https://github.com/annalorimer/security-resources/wiki/ARM)
