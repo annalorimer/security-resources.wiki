@@ -1,6 +1,6 @@
 Hiya! Welcome to Anna's fancy list of things she used/uses to learn All The Security Things™. 
 
-**[Not sure where to start?]()**
+**[Not sure where to start?](https://github.com/annalorimer/security-resources/wiki/Getting-Started!)**
 
 ### About This Wiki
 
