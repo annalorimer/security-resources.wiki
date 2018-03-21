@@ -16,7 +16,7 @@
 <br>
 [Cryptography](https://github.com/annalorimer/security-resources/wiki/Cryptography)
 <br>
-[CTfs](https://github.com/annalorimer/security-resources/wiki/CTFs)
+[CTFs](https://github.com/annalorimer/security-resources/wiki/CTFs)
 <br>
 [Law & Social Justice](https://github.com/annalorimer/security-resources/wiki/Law-&-Social-Justice)
 <br>
