@@ -7,6 +7,8 @@
  
 [John The Ripper](http://www.openwall.com/john/)
 
+[Kali Linux](https://www.kali.org/)
+
 [Wireshark](https://www.wireshark.org/)
 
 [radare2](https://github.com/radare/radare2) 🌟
