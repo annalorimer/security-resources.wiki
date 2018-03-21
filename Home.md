@@ -1,0 +1,10 @@
+Hiya! Welcome to Anna's fancy list of things she used/uses to learn All The Security Things™. 
+
+**[Not sure where to start?]()**
+
+### About This Wiki
+
+- It's a constant work in progress!
+- If you think something should be added, open a PR with a link to the tool/article/etc and what section you think it should go under
+- Items with 🌟next to them are my favourites 
+
