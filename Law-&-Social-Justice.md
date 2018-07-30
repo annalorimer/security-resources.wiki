@@ -2,6 +2,8 @@
 
 [Encryption is a Human Rights Issue](https://www.eff.org/deeplinks/2016/03/amnesty-international-encryption-human-rights-issue) from the EFF
 
+[Shining a Light on the Encryption Debate: A Canadian Field Guide](https://citizenlab.ca/wp-content/uploads/2018/05/Shining-A-Light-Encryption-CitLab-CIPPIC.pdf)
+
 
 ### CrySP Speaker Series on Privacy
 
