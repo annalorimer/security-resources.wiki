@@ -6,10 +6,11 @@ Not gonna lie, I asked "How do I get started in security?" (and variations there
 
 3. If you are reading a blog post, wiki page, book, paper, etc. and you come across something you've never heard of or don't understand, don't continue reading until you understand that thing. (Obviously, this won't work for everyone because everyone learns differently. One of my first year uni prof's gave me this advice and I've found it to be pretty effective.)
 
-4. Be prepared to not understand pretty much everything.
+4. Be prepared to not understand pretty much everything and it's totally ok to not understand everything.
 
 5. Have a decent understanding of programming. If you've never done any sort of programming before, check out [Code Academy](https://www.codecademy.com/) — the Python track is a good place to start.
 
 6. Don't just read about it! Reading about security is all well and good, but coding exploits will solidify your understanding. Check out the [CTFs](https://github.com/annalorimer/security-resources/wiki/CTFs) section to get started.
 
 7. Get yourself a bookmarking tool such as [Pocket](https://getpocket.com/). There will be lots of things you'll want to save for later and you'll need a way to organize them. (Don't be like me and use Twitter likes as your bookmarking tool)
+
