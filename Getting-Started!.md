@@ -1,4 +1,4 @@
-Not gonna lie, I asked "How do I get started in security?" (and variations thereof) a lot and I never have a good answer for it. So here's some general tips: 
+Not gonna lie, I get asked "How do I get started in security?" (and variations thereof) a lot and I never have a good answer for it. So here's some general tips: 
 
 1. Start with what you're interested in. If you heard about an exploit, tool, concept, etc what peaked your interest, dive into that first.
 
