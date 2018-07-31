@@ -5,7 +5,7 @@
 
 [Hex Fiend](http://ridiculousfish.com/hexfiend/)
  
-[John The Ripper](http://www.openwall.com/john/)
+[John The Ripper](http://www.openwall.com/john/) (not free booooo)
 
 [Kali Linux](https://www.kali.org/)
 
