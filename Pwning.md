@@ -1,1 +1,2 @@
 - [InsecureProgramming](https://github.com/gerasdf/InsecureProgramming)
+  - It's not explicitly called out anywhere, but the goal of each exercise is to get "you win!" to print out
